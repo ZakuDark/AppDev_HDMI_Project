@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Somatotype-Based Customized Fitness Guide</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar (Bootstrap) -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand logo" href="#home">BodyType Fitness Guide</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#somatotypes">Body Types</a></li>
+        <li class="nav-item"><a class="nav-link" href="#guide">Get Started</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero Section with Carousel -->
+  <section id="home" class="hero">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="hero-content container">
+            <h2>Fitness Plans Tailored to <em>Your</em> Body Type</h2>
+            <p>Ditch the "one size fits all" approach. Get exercises and nutrition guidance designed for your ectomorph, mesomorph, or endomorph body type.</p>
+            <a href="#guide" class="btn btn-primary btn-lg">Find Your Plan</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="hero-content container">
+            <h2>Know Your Body — Train Smarter</h2>
+            <p>Understand your unique body type characteristics and build a routine that actually works for you.</p>
+            <a href="#somatotypes" class="btn btn-primary btn-lg">Learn More</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="hero-content container">
+            <h2>Free Custom Plans — No Subscription</h2>
+            <p>Personalized fitness guidance based on science. Pick your body type and goal, get your plan instantly.</p>
+            <a href="#guide" class="btn btn-primary btn-lg">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">About</h2>
+      <p>Many exercise plans available online use a generalized approach that ignores key biological differences among the three body types: <strong>ectomorph, mesomorph, and endomorph</strong>. Each has unique metabolisms, muscle-building potential, and fat-storing tendencies — so training and nutrition should differ too.</p>
+      <p>This mismatch often leads to poor results, frustration, and wasted effort. Our project addresses this gap by providing prebuilt, customized exercise plans accessible to all through a free website — no personal coaching required.</p>
+    </div>
+  </section>
+
+  <!-- Somatotypes Section -->
+  <section id="somatotypes" class="section bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Understand Your Body Type</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <h3 class="card-title text-primary">Ectomorph</h3>
+              <p class="card-text"><strong>Characteristics:</strong> Naturally lean, fast metabolism, hard to gain muscle or weight.</p>
+              <p class="card-text"><strong>Focus:</strong> Higher calorie intake, strength training, longer rest periods.</p>
+              <a href="https://www.britannica.com/science/ectomorph" target="_blank" class="btn btn-outline-primary">More Info →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <h3 class="card-title text-primary">Mesomorph</h3>
+              <p class="card-text"><strong>Characteristics:</strong> Athletic build, gains muscle easily, moderate metabolism.</p>
+              <p class="card-text"><strong>Focus:</strong> Balanced mix of strength and cardio, consistent nutrition.</p>
+              <a href="https://www.britannica.com/science/mesomorph" target="_blank" class="btn btn-outline-primary">More Info →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <h3 class="card-title text-primary">Endomorph</h3>
+              <p class="card-text"><strong>Characteristics:</strong> Naturally solid, slower metabolism, gains muscle easily but also stores fat readily.</p>
+              <p class="card-text"><strong>Focus:</strong> Higher protein, calorie control, regular cardio + strength training.</p>
+              <a href="https://www.britannica.com/science/endomorph" target="_blank" class="btn btn-outline-primary">More Info →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Get Your Plan Section with Modal -->
+  <section id="guide" class="section py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Get Your Custom Plan</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <form id="planForm" class="p-4 bg-white rounded shadow">
+            <div class="mb-3">
+              <label for="body-type" class="form-label">Select Your Body Type:</label>
+              <select id="body-type" name="body-type" class="form-select" required>
+                <option value="">-- Choose your body type --</option>
+                <option value="ectomorph">Ectomorph</option>
+                <option value="mesomorph">Mesomorph</option>
+                <option value="endomorph">Endomorph</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="goal" class="form-label">Select Your Primary Goal:</label>
+              <select id="goal" name="goal" class="form-select" required>
+                <option value="">-- Choose your goal --</option>
+                <option value="fit">Stay Fit</option>
+                <option value="muscle">Build Muscle</option>
+                <option value="athletic">Be Athletic</option>
+                <option value="mobility">Improve Mobility</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">View My Plan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan Result Modal -->
+  <div class="modal fade" id="resultModal" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="modalLabel">Your Custom Plan</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="modalBody">
+          <!-- Content filled by JavaScript -->
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <section id="features" class="section bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Exercise Plan Features</h2>
+      <div class="row">
+        <div class="col-md-8 offset-md-2">
+          <ul class="feature-list fs-5">
+            <li class="mb-2"><strong>Body-Type Selection</strong> — Choose ectomorph, mesomorph, or endomorph to see plans built for you.</li>
+            <li class="mb-2"><strong>Goal-Based Categories</strong> — Within your body type, select goals: Fit, Build Muscle, Athletic, or Mobility.</li>
+            <li class="mb-2"><strong>Detailed Exercise Guides</strong> — Each exercise includes descriptions, sets/reps, and body-type-specific tips.</li>
+            <li class="mb-2"><strong>Nutrition & Body-Type Info</strong> — Learn your strengths, challenges, and eating guidelines.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="section py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Project Team: HDMI</h2>
+      <div class="row justify-content-center">
+        <div class="col-auto">
+          <ul class="member-list list-unstyled fs-5">
+            <li>Jomiere D. Dumaran</li>
+            <li>Justin Jin O. Echarri</li>
+            <li>Ken Torocio</li>
+            <li>Reymart C. Belleza</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+  <div class="container text-center">
+    <p class="mb-1">&copy; 2026 Group HDMI — Somatotype-Based Customized Fitness Guide</p>
+    <p class="text-muted mb-0">Project for Health & Fitness Tools | All content is for educational purposes</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS + Popper + Custom Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Plan Modal Logic
+  document.getElementById('planForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const bodyType = document.getElementById('body-type').value;
+    const goal = document.getElementById('goal').value;
+    
+    if (!bodyType || !goal) return;
+    
+    const planData = {
+      ectomorph: {
+        fit: " <strong>Ectomorph: Stay Fit:</strong><br>• 3–4 days of moderate cardio per week<br>• Full-body strength training 3x/week<br>• Eat at slight calorie surplus<br>• Prioritize sleep & recovery",
+        muscle: " <strong>Ectomorph:  Build Muscle:</strong><br>• Compound lifts: squats, deadlifts, bench press<br>• 4–5 days strength training<br>• Calorie surplus + high protein<br>• Longer rest between sets<br>• Limit excessive cardio",
+        athletic: " <strong>Ectomorph: Be Athletic:</strong><br>• Mix of HIIT + strength<br>• 4–5 training days<br>• Carbs around workouts for energy<br>• Focus on explosive movements",
+        mobility: " <strong>Ectomorph: Improve Mobility:</strong><br>• Yoga or Pilates 3–4x/week<br>• Light resistance + stretching<br>• Stay hydrated & eat enough protein<br>• Gentle daily movement"
+      },
+      mesomorph: {
+        fit: " <strong>Mesomorph: Stay Fit:</strong><br>• 3 days strength + 2–3 days cardio<br>• Balanced macronutrients<br>• Maintain consistent routine<br>• Moderate calories",
+        muscle: " <strong>Mesomorph: Build Muscle:</strong><br>• 4–5 days progressive overload<br>• Moderate calorie surplus<br>• 1.6–2.2g protein per kg body weight<br>• Mix compound + isolation exercises",
+        athletic: " <strong>Mesomorph: Be Athletic:</strong><br>• Circuit training + sports practice<br>• Strength + speed work<br>• Balanced nutrition<br>• Performance-focused workouts",
+        mobility: " <strong>Mesomorph: Improve Mobility:</strong><br>• Dynamic stretching pre-workout<br>• Foam rolling daily<br>• Yoga 2x/week<br>• Full range-of-motion exercises"
+      },
+      endomorph: {
+        fit: " <strong>Endomorph: Stay Fit:</strong><br>• Daily movement (walking counts!)<br>• Strength training preserves muscle<br>• Calorie control, higher protein<br>• Consistent sleep schedule",
+        muscle: " <strong>Endomorph: Build Muscle:</strong><br>• Strength training 4x/week<br>• High protein intake<br>• Slight calorie deficit maintenance<br>• Cardio to support metabolism",
+        athletic: " <strong>Endomorph: Be Athletic:</strong><br>• Metabolic conditioning circuits<br>• Steady cardio + strength<br>• Fiber-rich meals, portion control<br>• Gradual intensity increases",
+        mobility: " <strong>Endomorph: Improve Mobility:</strong><br>• Gentle daily movement<br>• Chair yoga & stretching<br>• Consistency over intensity<br>• Hydration is key"
+      }
+    };
+    
+    document.getElementById('modalBody').innerHTML = planData[bodyType][goal];
+    const modal = new bootstrap.Modal(document.getElementById('resultModal'));
+    modal.show();
+  });
+</script>
+</body>
+</html>
